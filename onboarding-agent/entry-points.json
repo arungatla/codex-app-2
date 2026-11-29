@@ -1,0 +1,200 @@
+{
+    "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+    "$id": "entry-points.json",
+    "entryPoints": [
+        {
+            "filePath": "agent",
+            "uniqueId": "a69f93d7-d838-412d-810a-42f81670b2cc",
+            "type": "agent",
+            "input": {
+                "type": "object",
+                "properties": {
+                    "messages": {
+                        "anyOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "array",
+                                "items": {
+                                    "type": "object"
+                                }
+                            }
+                        ],
+                        "title": "Messages",
+                        "description": "User messages to send to the agent"
+                    },
+                    "session_id": {
+                        "description": "Browser session ID used to correlate UiPath traces",
+                        "title": "Session Id",
+                        "type": "string"
+                    },
+                    "selected_person_id": {
+                        "description": "Currently selected employee ID",
+                        "title": "Selected Person Id",
+                        "type": "string"
+                    },
+                    "directory_json": {
+                        "default": "",
+                        "description": "Current onboarding directory snapshot as JSON",
+                        "title": "Directory Json",
+                        "type": "string"
+                    },
+                    "learning_courses_json": {
+                        "default": "",
+                        "description": "Current learning course catalog as JSON",
+                        "title": "Learning Courses Json",
+                        "type": "string"
+                    },
+                    "snapshot_gzip_base64": {
+                        "default": "",
+                        "description": "Compact gzip snapshot of the current directory and course catalog",
+                        "title": "Snapshot Gzip Base64",
+                        "type": "string"
+                    }
+                },
+                "required": [
+                    "messages",
+                    "session_id",
+                    "selected_person_id"
+                ]
+            },
+            "output": {
+                "type": "object",
+                "properties": {
+                    "result": {
+                        "description": "The assistant response shown in the onboarding workspace",
+                        "title": "Result",
+                        "type": "string"
+                    },
+                    "changes": {
+                        "description": "Confirmed checklist mutations, exactly matching tool results",
+                        "items": {
+                            "properties": {
+                                "action": {
+                                    "enum": [
+                                        "create_task",
+                                        "assign_task",
+                                        "assign_course"
+                                    ],
+                                    "title": "Action",
+                                    "type": "string"
+                                },
+                                "person_id": {
+                                    "title": "Person Id",
+                                    "type": "string"
+                                },
+                                "title": {
+                                    "title": "Title",
+                                    "type": "string"
+                                },
+                                "description": {
+                                    "default": "",
+                                    "title": "Description",
+                                    "type": "string"
+                                },
+                                "category": {
+                                    "default": "General",
+                                    "title": "Category",
+                                    "type": "string"
+                                },
+                                "assignee": {
+                                    "default": "Unassigned",
+                                    "title": "Assignee",
+                                    "type": "string"
+                                },
+                                "due": {
+                                    "default": "Before start",
+                                    "title": "Due",
+                                    "type": "string"
+                                },
+                                "course_id": {
+                                    "default": "",
+                                    "title": "Course Id",
+                                    "type": "string"
+                                }
+                            },
+                            "required": [
+                                "action",
+                                "person_id",
+                                "title"
+                            ],
+                            "title": "Change",
+                            "type": "object"
+                        },
+                        "title": "Changes",
+                        "type": "array"
+                    }
+                },
+                "required": [
+                    "result"
+                ],
+                "title": "Output"
+            },
+            "graph": {
+                "nodes": [
+                    {
+                        "id": "__start__",
+                        "name": "__start__",
+                        "type": "__start__",
+                        "subgraph": null,
+                        "metadata": null
+                    },
+                    {
+                        "id": "new_hire_onboarding_copilot",
+                        "name": "new_hire_onboarding_copilot",
+                        "type": "node",
+                        "subgraph": null,
+                        "metadata": null
+                    },
+                    {
+                        "id": "new_hire_onboarding_copilot_tools",
+                        "name": "tools",
+                        "type": "tool",
+                        "subgraph": null,
+                        "metadata": {
+                            "tool_names": [
+                                "lookup_teammates",
+                                "list_onboarding_tasks",
+                                "create_onboarding_task",
+                                "assign_onboarding_task",
+                                "list_learning_courses",
+                                "assign_learning_course"
+                            ],
+                            "tool_count": 6
+                        }
+                    },
+                    {
+                        "id": "__end__",
+                        "name": "__end__",
+                        "type": "__end__",
+                        "subgraph": null,
+                        "metadata": null
+                    }
+                ],
+                "edges": [
+                    {
+                        "source": "new_hire_onboarding_copilot",
+                        "target": "new_hire_onboarding_copilot_tools",
+                        "label": null
+                    },
+                    {
+                        "source": "new_hire_onboarding_copilot_tools",
+                        "target": "new_hire_onboarding_copilot",
+                        "label": null
+                    },
+                    {
+                        "source": "__start__",
+                        "target": "new_hire_onboarding_copilot",
+                        "label": "input"
+                    },
+                    {
+                        "source": "new_hire_onboarding_copilot",
+                        "target": "__end__",
+                        "label": "output"
+                    }
+                ]
+            }
+        }
+    ]
+}

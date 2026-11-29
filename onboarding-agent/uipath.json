@@ -1,0 +1,16 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/uipath",
+  "id": "a2480dc9-0aea-4e49-ae21-a17d22cb1047",
+  "runtimeOptions": {
+    "isConversational": true
+  },
+  "packOptions": {
+    "fileExtensionsIncluded": [".py", ".json"],
+    "filesIncluded": ["pyproject.toml"],
+    "filesExcluded": [],
+    "directoriesExcluded": [".venv", "__pycache__"],
+    "includeUvLock": true
+  },
+  "functions": {},
+  "agents": {}
+}

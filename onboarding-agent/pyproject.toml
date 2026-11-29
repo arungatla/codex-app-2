@@ -1,0 +1,9 @@
+[project]
+name = "onboarding-agent"
+version = "0.0.2"
+description = "Trace-enabled new hire onboarding copilot"
+authors = [{ name = "People Operations" }]
+dependencies = [
+    "uipath-openai-agents>=0.1.2, <0.2.0",
+]
+requires-python = ">=3.11"

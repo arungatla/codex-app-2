@@ -1,0 +1,13 @@
+{
+  "name": "new-hire-onboarding-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local onboarding dashboard and OpenAI-powered HR coordination assistant.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "LND-101",
+    "title": "Welcome to Horizon",
+    "category": "Company orientation",
+    "provider": "Horizon Learning · sample",
+    "duration": "35 min",
+    "description": "Learn the company story, teams, ways of working, and where to get help.",
+    "level": "Everyone"
+  },
+  {
+    "id": "LND-102",
+    "title": "Security and Safe Data Handling",
+    "category": "Security & compliance",
+    "provider": "Horizon Learning · sample",
+    "duration": "45 min",
+    "description": "Practice safe handling of company and customer information, accounts, and devices.",
+    "level": "Required"
+  },
+  {
+    "id": "LND-103",
+    "title": "Automation Foundations with UiPath",
+    "category": "Automation",
+    "provider": "Horizon Learning · sample",
+    "duration": "2 hr",
+    "description": "An introduction to automation concepts, UiPath products, and responsible automation design.",
+    "level": "Beginner"
+  },
+  {
+    "id": "LND-104",
+    "title": "Building Helpful AI Agents",
+    "category": "AI & automation",
+    "provider": "Horizon Learning · sample",
+    "duration": "90 min",
+    "description": "Explore agent tools, human review, clear task boundaries, and useful activity traces.",
+    "level": "Beginner"
+  },
+  {
+    "id": "LND-105",
+    "title": "Inclusive Collaboration",
+    "category": "Ways of working",
+    "provider": "Horizon Learning · sample",
+    "duration": "30 min",
+    "description": "Set shared expectations for accessible meetings, feedback, and cross-team collaboration.",
+    "level": "Everyone"
+  },
+  {
+    "id": "LND-106",
+    "title": "Product Quality and Release Readiness",
+    "category": "Product & engineering",
+    "provider": "Horizon Learning · sample",
+    "duration": "60 min",
+    "description": "Review the team's approach to quality checks, release notes, ownership, and escalation.",
+    "level": "Role-based"
+  },
+  {
+    "id": "LND-107",
+    "title": "Customer Context and Product Story",
+    "category": "Product knowledge",
+    "provider": "Horizon Learning · sample",
+    "duration": "50 min",
+    "description": "Understand our customer groups, product goals, and how teams connect their work to outcomes.",
+    "level": "Everyone"
+  },
+  {
+    "id": "LND-108",
+    "title": "First-Time Manager Essentials",
+    "category": "Leadership",
+    "provider": "Horizon Learning · sample",
+    "duration": "2 hr",
+    "description": "A practical starting point for one-to-ones, team goals, coaching, and new-manager support.",
+    "level": "Manager"
+  }
+]

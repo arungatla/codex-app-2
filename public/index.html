@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f7f4" />
+    <title>Onboarding desk · People Ops</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="brand"><span class="brand-mark">h</span><span>horizon<span class="brand-muted">/people</span></span></div>
+        <div class="workspace-label">WORKSPACE</div>
+        <nav class="nav-list" aria-label="Main navigation">
+          <a class="nav-item" href="#"><span class="nav-icon grid-icon"></span>Overview</a>
+          <a class="nav-item active" href="#"><span class="nav-icon people-icon"></span>Onboarding<span class="nav-count">6</span></a>
+          <a class="nav-item" href="#learning-panel"><span class="nav-icon chart-icon"></span>Learning</a>
+          <a class="nav-item" href="#"><span class="nav-icon calendar-icon"></span>Time off</a>
+          <a class="nav-item" href="#"><span class="nav-icon chart-icon"></span>People insights</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="help-card"><div class="help-orb">?</div><strong>Need a hand?</strong><p>Your People Ops team is one message away.</p><a href="mailto:peopleops@example.invalid">Contact People Ops <span>↗</span></a></div>
+          <div class="user-mini"><div class="avatar avatar-small">PN</div><div><strong>Priya Nair</strong><span>People Operations</span></div><span class="dots">···</span></div>
+        </div>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <div class="breadcrumb">People <span>/</span> Onboarding <span>/</span> <strong id="crumb-name">New hire</strong></div>
+          <div class="topbar-right"><button id="browse-people-button" class="button directory-button">People <span id="people-count">100</span></button><button id="add-person-button" class="button button-primary">＋ Add teammate</button><div class="sync-indicator"><span></span> All changes saved</div><div class="avatar avatar-small">PN</div></div>
+        </header>
+
+        <section class="welcome-row">
+          <div><div class="eyebrow">NEW HIRE ONBOARDING <span class="eyebrow-dot"></span> DECEMBER 2026</div><h1>Let’s make day one feel easy.</h1><p class="page-subtitle">A clear plan for your new teammate, from the first hello to their first week.</p></div>
+          <button id="share-button" class="button button-outline"><span class="share-symbol">↗</span> Share checklist</button>
+        </section>
+
+        <section class="hero-card">
+          <div class="hero-text"><div class="hero-label"><span class="sparkle">✳</span> ONBOARDING OVERVIEW</div><h2 id="hero-title">Your new hire is almost ready</h2><p id="hero-copy">A few thoughtful touches will make Maya’s first day feel seamless.</p><div class="hero-meta"><span class="meta-icon">◷</span><span><strong id="days-until">2 days</strong> until start date</span><span class="meta-divider"></span><span class="meta-icon">⌖</span><span id="hero-location">Bengaluru · Hybrid</span></div></div>
+          <div class="readiness-card"><div class="readiness-top"><span>READINESS</span><span class="readiness-dot"></span></div><div class="readiness-value"><strong id="readiness-percent">50</strong><span>%</span></div><div class="readiness-progress"><span id="readiness-bar"></span></div><div class="readiness-caption"><strong id="readiness-count">4 of 8 tasks</strong><span>completed</span></div><div class="readiness-note"><span>↗</span> On track for a great start</div></div>
+          <div class="hero-decoration decoration-one"></div><div class="hero-decoration decoration-two"></div>
+        </section>
+
+        <section class="content-grid">
+          <div class="left-column">
+            <article class="panel profile-panel">
+              <div class="panel-heading"><div><span class="section-kicker">THE PERSON</span><h3>Meet your new teammate</h3></div><button class="more-button" aria-label="More employee options">···</button></div>
+              <div class="profile-main"><div class="avatar avatar-large" id="employee-avatar">MC</div><div class="profile-name"><h2 id="employee-name">Maya Chen</h2><p id="employee-role">Product Designer <span>·</span> Product & Design</p></div></div>
+              <div class="profile-details"><div><span class="detail-label">START DATE</span><strong id="employee-start">Tuesday, Dec 1</strong></div><div><span class="detail-label">LOCATION</span><strong id="employee-location">Bengaluru · Hybrid</strong></div></div>
+              <div class="people-row"><div class="person-chip"><div class="avatar avatar-tiny avatar-lilac">LH</div><div><span>MANAGER</span><strong id="employee-manager">Leila Hassan</strong></div></div><div class="person-chip"><div class="avatar avatar-tiny avatar-peach">AM</div><div><span>ONBOARDING BUDDY</span><strong id="employee-buddy">Arjun Mehta</strong></div></div></div>
+              <div class="profile-footer"><span class="profile-id">EMPLOYEE ID <strong id="employee-id">NH-1042</strong></span><span class="profile-status"><i></i> Pre-boarding</span></div>
+            </article>
+
+            <article class="panel milestones-panel">
+              <div class="panel-heading"><div><span class="section-kicker">THE JOURNEY</span><h3>Onboarding timeline</h3></div><button class="text-button" id="timeline-button">View timeline <span>↗</span></button></div>
+              <div class="timeline">
+                <div class="timeline-item complete"><div class="timeline-marker">✓</div><div><strong>Offer accepted</strong><span>Nov 20 · All set</span></div><span class="timeline-state">DONE</span></div>
+                <div class="timeline-item complete"><div class="timeline-marker">✓</div><div><strong>Pre-boarding</strong><span>Nov 24 – Nov 30 · In progress</span></div><span class="timeline-state">NOW</span></div>
+                <div class="timeline-item upcoming"><div class="timeline-marker"></div><div><strong>First day</strong><span>Dec 1 · Welcome to Horizon</span></div><span class="timeline-state">NEXT</span></div>
+                <div class="timeline-item future"><div class="timeline-marker"></div><div><strong>First week</strong><span>Dec 1 – Dec 5 · Settle in</span></div></div>
+              </div>
+            </article>
+
+            <article class="panel learning-panel" id="learning-panel">
+              <div class="panel-heading"><div><span class="section-kicker">LEARNING & DEVELOPMENT</span><h3>Company learning library</h3></div><button id="add-course-button" class="text-button">＋ Add course</button></div>
+              <p class="learning-intro">Assign a course here or ask the People Ops Copilot to enroll a teammate or team.</p>
+              <div id="learning-course-list" class="learning-course-list"></div>
+            </article>
+          </div>
+
+          <div class="right-column">
+            <article class="panel checklist-panel">
+              <div class="panel-heading checklist-heading"><div><span class="section-kicker">THE PLAN</span><h3>Before day one</h3></div><button class="filter-button" id="filter-button">All tasks <span>⌄</span></button></div>
+              <div class="task-summary"><span id="task-summary-text">4 completed · 4 to go</span><button id="expand-tasks" class="task-expand">Show all <span>⌄</span></button></div>
+              <div id="task-list" class="task-list"></div>
+              <div class="checklist-footer"><span class="footer-check">✓</span><span>Little steps add up to a warm welcome.</span><button id="add-task-button" class="add-task">＋</button></div>
+            </article>
+
+            <article class="copilot-card">
+              <div class="copilot-header"><div class="copilot-title"><div class="copilot-mark"><span>✳</span></div><div><strong>People Ops Copilot</strong><span id="ai-status">Demo mode · OpenAI not connected</span></div></div><button id="chat-clear-button" class="text-button">New chat</button></div>
+              <div class="copilot-welcome"><div class="copilot-greeting">Good morning, Priya <span>✦</span></div><p>I’ve reviewed <strong id="copilot-person">Maya Chen</strong>’s onboarding plan and can look up anyone on the team. What would you like to do?</p></div>
+              <div id="chat-messages" class="chat-messages" aria-live="polite"></div>
+              <div class="suggestions" id="suggestions"><button data-person-prompt="What is still outstanding for {person}?" data-prompt="What is still outstanding for Maya Chen?">What’s still outstanding?</button><button data-person-prompt="Draft a warm welcome email for {person}." data-prompt="Draft a warm welcome email for Maya Chen.">Draft a welcome note</button><button data-person-prompt="What should I prioritize next for {person}?" data-prompt="What should I prioritize next for Maya Chen?">What should I prioritize?</button><button data-person-prompt="Assign the UiPath automation foundations course to {person} by day 30." data-prompt="Assign the UiPath automation foundations course to Maya Chen by day 30.">Assign learning</button></div>
+              <form id="chat-form" class="chat-form"><input id="chat-input" type="text" placeholder="Ask about Maya’s onboarding…" autocomplete="off" maxlength="2000" aria-label="Ask the onboarding assistant" /><button type="submit" aria-label="Send message">↑</button></form>
+              <div class="copilot-disclaimer"><span>✳</span> AI can make mistakes. Review drafts before sharing.</div>
+            </article>
+            <article class="panel activity-panel"><div class="activity-heading"><div><span class="section-kicker">AGENT ACTIVITY</span><h3>Session activity <span id="activity-count" class="activity-count">0</span></h3></div><button id="refresh-activity" class="text-button">Refresh</button></div><div class="agent-flow-inspector"><div class="flow-inspector-heading"><strong>Latest agent flow</strong><span id="flow-run-type">WAITING</span></div><div id="flow-span-list" class="flow-span-list"><span class="flow-empty">Run the copilot to capture trace spans for this session.</span></div></div><div id="activity-list" class="activity-list"><div class="activity-empty">Agent actions for this browser session will appear here.</div></div><div class="session-id">SESSION <code id="session-id-display"></code></div><p class="trace-scope-note">Local traces stay on this device; Cloud job traces are available in UiPath Orchestrator.</p></article>
+          </div>
+        </section>
+        <footer class="page-footer"><span>HORIZON PEOPLE EXPERIENCE</span><span>Thoughtful onboarding, one step at a time <i>✳</i></span></footer>
+      </main>
+    </div>
+    <dialog id="directory-dialog" class="app-dialog"><div class="dialog-heading"><div><span class="section-kicker">TEAM DIRECTORY</span><h2>Find a teammate</h2><p>Search all teammates and open their onboarding plan.</p></div><button class="dialog-close" data-close="directory-dialog" aria-label="Close">×</button></div><label class="directory-search-label"><span>⌕</span><input id="directory-search" type="search" placeholder="Name, role, department, or employee ID" autocomplete="off"></label><div id="directory-results" class="directory-results"></div></dialog>
+    <dialog id="add-person-dialog" class="app-dialog"><div class="dialog-heading"><div><span class="section-kicker">NEW TEAMMATE</span><h2>Add to onboarding</h2><p>We’ll check for an existing person before creating their profile.</p></div><button class="dialog-close" data-close="add-person-dialog" aria-label="Close">×</button></div><form id="add-person-form" class="add-person-form"><label>Full name<input name="name" required maxlength="80" placeholder="e.g. Asha Rao" /></label><div class="form-pair"><label>Job title<input name="role" required maxlength="100" placeholder="Product Manager" /></label><label>Department<input name="department" required maxlength="100" placeholder="Product & Design" /></label></div><div class="form-pair"><label>Start date<input name="startDate" type="date" required /></label><label>Location<input name="location" maxlength="100" placeholder="Bengaluru · Hybrid" /></label></div><div class="form-pair"><label>Manager<input name="manager" required maxlength="80" placeholder="Manager name" /></label><label>Onboarding buddy<input name="buddy" maxlength="80" placeholder="Buddy name (optional)" /></label></div><div class="dialog-actions"><button type="button" class="button" data-close="add-person-dialog">Cancel</button><button type="submit" class="button button-primary">Add teammate</button></div></form></dialog>
+    <dialog id="add-course-dialog" class="app-dialog"><div class="dialog-heading"><div><span class="section-kicker">LEARNING LIBRARY</span><h2>Add a course</h2><p>Add a learning item that can be assigned from the library or by the copilot.</p></div><button class="dialog-close" data-close="add-course-dialog" aria-label="Close">×</button></div><form id="add-course-form" class="add-person-form"><label>Course title<input name="title" required maxlength="120" placeholder="e.g. Product quality essentials" /></label><div class="form-pair"><label>Provider<input name="provider" maxlength="80" placeholder="Horizon Learning" /></label><label>Category<input name="category" maxlength="60" placeholder="Product & engineering" /></label></div><div class="form-pair"><label>Duration<input name="duration" maxlength="40" placeholder="45 min or self-paced" /></label><label>Audience<input name="level" maxlength="40" placeholder="Everyone" /></label></div><label>Description<textarea name="description" maxlength="500" rows="3" placeholder="What will teammates learn?"></textarea></label><div class="dialog-actions"><button type="button" class="button" data-close="add-course-dialog">Cancel</button><button type="submit" class="button button-primary">Add course</button></div></form></dialog>
+    <div class="dialog-scrim" hidden></div>
+    <div id="toast" class="toast" role="status"></div>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

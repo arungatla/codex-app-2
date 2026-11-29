@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1000" viewBox="0 0 1800 1000" role="img" aria-labelledby="title desc">
+  <title id="title">UiPath coded agent topology</title>
+  <desc id="desc">The input enters the new hire onboarding copilot. The copilot calls six tools and returns a response and optional checklist changes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7f8f5"/><stop offset="1" stop-color="#eef3ef"/></linearGradient>
+    <linearGradient id="agent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#12664f"/><stop offset="1" stop-color="#0a473b"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#173a31" flood-opacity=".11"/></filter>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1 1 10 6 1 11" fill="none" stroke="#5a756b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="arrowLight" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1 1 10 6 1 11" fill="none" stroke="#c2ead8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <style>
+      text{font-family:Inter,'Segoe UI',Arial,sans-serif;fill:#18352d}.eyebrow{font-size:15px;font-weight:700;letter-spacing:2.4px;fill:#667b72}.heading{font-size:35px;font-weight:750;letter-spacing:-.7px}.sub{font-size:18px;fill:#6f8078}.cardTitle{font-size:22px;font-weight:700}.body{font-size:17px;fill:#667b72}.small{font-size:14px;font-weight:700;letter-spacing:1.6px;fill:#789087}.tool{font-size:15px;font-family:Consolas,'Courier New',monospace;fill:#294b40}.arrowLabel{font-size:14px;font-weight:650;fill:#63796f}.white{fill:#fff}.light{fill:#d9eee5}.agentSub{font-size:17px;fill:#d1e8de}
+    </style>
+  </defs>
+  <rect width="1800" height="1000" rx="28" fill="url(#bg)"/>
+  <rect x="84" y="62" width="260" height="40" rx="20" fill="#e1eee7"/>
+  <circle cx="108" cy="82" r="6" fill="#16805f"/>
+  <text x="126" y="88" class="eyebrow" style="font-size:13px;letter-spacing:1.4px;fill:#25634f">UIPATH CODED AGENT</text>
+  <text x="84" y="161" class="heading">New hire onboarding copilot</text>
+  <text x="84" y="198" class="sub">Generated topology · OpenAI Agents framework · Python</text>
+
+  <!-- Start and agent path -->
+  <g filter="url(#shadow)">
+    <rect x="380" y="282" width="340" height="112" rx="20" fill="#ffffff" stroke="#dce6df"/>
+    <rect x="380" y="282" width="7" height="112" rx="3.5" fill="#82b79e"/>
+  </g>
+  <text x="416" y="319" class="small">INPUT</text>
+  <text x="416" y="357" class="cardTitle">__start__</text>
+  <text x="416" y="381" class="body">Session + directory context</text>
+
+  <path d="M550 394 V454" fill="none" stroke="#5a756b" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="570" y="430" class="arrowLabel">input</text>
+
+  <g filter="url(#shadow)">
+    <rect x="270" y="470" width="560" height="218" rx="24" fill="url(#agent)"/>
+  </g>
+  <circle cx="319" cy="521" r="18" fill="#a8dfc4"/>
+  <path d="M312 521h14M319 514v14" stroke="#14624c" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="352" y="528" class="eyebrow light" style="font-size:13px">AGENT</text>
+  <text x="316" y="574" class="white" style="font-size:25px;font-weight:700">new_hire_onboarding_copilot</text>
+  <text x="316" y="612" class="agentSub">Reasons over team and onboarding context</text>
+  <rect x="316" y="641" width="188" height="28" rx="14" fill="#ffffff" fill-opacity=".13"/>
+  <text x="332" y="660" class="light" style="font-size:13px;font-weight:650">Output: result + changes</text>
+
+  <!-- Tool calls and return -->
+  <path d="M830 524 H1045" fill="none" stroke="#5a756b" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="886" y="505" class="arrowLabel">tool calls</text>
+
+  <g filter="url(#shadow)">
+    <rect x="1070" y="354" width="600" height="392" rx="24" fill="#ffffff" stroke="#dce6df"/>
+    <rect x="1070" y="354" width="600" height="74" rx="24" fill="#e8f1eb"/>
+    <path d="M1070 405v23h600v-23" fill="#e8f1eb"/>
+  </g>
+  <text x="1110" y="400" class="eyebrow" style="font-size:13px">TOOLS</text>
+  <text x="1618" y="400" text-anchor="end" class="small" style="font-size:13px">6 FUNCTIONS</text>
+  <g>
+    <circle cx="1118" cy="465" r="5" fill="#4d9a76"/><text x="1138" y="471" class="tool">lookup_teammates</text>
+    <circle cx="1118" cy="509" r="5" fill="#4d9a76"/><text x="1138" y="515" class="tool">list_onboarding_tasks</text>
+    <circle cx="1118" cy="553" r="5" fill="#4d9a76"/><text x="1138" y="559" class="tool">create_onboarding_task</text>
+    <circle cx="1118" cy="597" r="5" fill="#4d9a76"/><text x="1138" y="603" class="tool">assign_onboarding_task</text>
+    <circle cx="1118" cy="641" r="5" fill="#4d9a76"/><text x="1138" y="647" class="tool">list_learning_courses</text>
+    <circle cx="1118" cy="685" r="5" fill="#4d9a76"/><text x="1138" y="691" class="tool">assign_learning_course</text>
+  </g>
+  <path d="M1070 715 C1015 820 918 820 830 650" fill="none" stroke="#81a996" stroke-width="2.3" stroke-dasharray="8 8" marker-end="url(#arrow)"/>
+  <text x="920" y="810" class="arrowLabel">tool results return to agent</text>
+
+  <!-- Output -->
+  <path d="M550 688 V790" fill="none" stroke="#5a756b" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="570" y="755" class="arrowLabel">output</text>
+  <g filter="url(#shadow)">
+    <rect x="380" y="808" width="340" height="112" rx="20" fill="#ffffff" stroke="#dce6df"/>
+    <rect x="380" y="808" width="7" height="112" rx="3.5" fill="#82b79e"/>
+  </g>
+  <text x="416" y="845" class="small">RESPONSE</text>
+  <text x="416" y="883" class="cardTitle">__end__</text>
+  <text x="416" y="907" class="body">Copilot reply + confirmed changes</text>
+
+  <text x="84" y="963" class="body" style="font-size:14px">Source: onboarding-agent/agent.mermaid · UiPath generated topology</text>
+</svg>

@@ -1,0 +1,10 @@
+.env
+node_modules/
+npm-debug.log*
+server*.log
+.venv/
+__pycache__/
+onboarding-agent/.uipath/
+data/agent-runs/
+data/agent-traces/
+data/agent-activity.jsonl
